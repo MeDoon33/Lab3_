@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35521.163
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuanLySinhVien", "QuanLySinhVien\QuanLySinhVien.csproj", "{E26B88BD-114B-44C2-951D-77F8018BCA68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Đọc tập tin JSON", "..\Đọc tập tin JSON\Đọc tập tin JSON.csproj", "{33F7E06D-D549-47DA-9D28-D4CAEB6518F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Đọc tập tin XML", "..\Đọc và ghi tập tin XML\Đọc tập tin XML.csproj", "{EFEC6E82-74F5-40F1-A03B-08C6C0442810}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ghi tập tin XML", "..\Ghi tập tin XML\Ghi tập tin XML.csproj", "{0A06F454-9B14-4F6B-87A5-10C1350BDE1F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E26B88BD-114B-44C2-951D-77F8018BCA68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E26B88BD-114B-44C2-951D-77F8018BCA68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E26B88BD-114B-44C2-951D-77F8018BCA68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E26B88BD-114B-44C2-951D-77F8018BCA68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33F7E06D-D549-47DA-9D28-D4CAEB6518F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33F7E06D-D549-47DA-9D28-D4CAEB6518F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33F7E06D-D549-47DA-9D28-D4CAEB6518F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33F7E06D-D549-47DA-9D28-D4CAEB6518F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EFEC6E82-74F5-40F1-A03B-08C6C0442810}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFEC6E82-74F5-40F1-A03B-08C6C0442810}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFEC6E82-74F5-40F1-A03B-08C6C0442810}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFEC6E82-74F5-40F1-A03B-08C6C0442810}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A06F454-9B14-4F6B-87A5-10C1350BDE1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A06F454-9B14-4F6B-87A5-10C1350BDE1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A06F454-9B14-4F6B-87A5-10C1350BDE1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A06F454-9B14-4F6B-87A5-10C1350BDE1F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CC9AABA-D930-4DBB-BE3B-ACEAD3C05F41}
+	EndGlobalSection
+EndGlobal
